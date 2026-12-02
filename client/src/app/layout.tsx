@@ -6,11 +6,11 @@ import { Footer } from "@/components/Footer";
 
 export const metadata: Metadata = {
   title: {
-    default: "Tim Huitt — Software Engineer",
+    default: "Tim Huitt | Full-Stack Engineer — React, Next.js, TypeScript",
     template: "%s | Tim Huitt",
   },
   description:
-    "Full-stack engineer building production web applications with React, Next.js, TypeScript, Node.js, PostgreSQL, and AWS. Most recently sole engineer on a healthcare operations platform.",
+    "Full-stack engineer — React, Next.js, TypeScript, Node.js, PostgreSQL, AWS. Recently sole engineer on a healthcare operations platform from architecture to deployment.",
   authors: [{ name: "Tim Huitt", url: "https://portfolio.timhuitt.com" }],
   keywords: [
     "Tim Huitt",
