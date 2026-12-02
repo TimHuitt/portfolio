@@ -5,7 +5,11 @@ export const alt = "Tim Huitt, Full-Stack Software Engineer";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
-export default function Image() {
+export default async function Image() {
+  const interBold = await fetch(
+    "https://fonts.gstatic.com/s/inter/v13/UcCO3FwrK3iLTeHuS_fvQtMwCp50KnMw2boKoduKmMEVuFuYAZJhiJ-Ek-_EeA.woff2",
+  ).then((r) => r.arrayBuffer());
+
   return new ImageResponse(
     (
       <div
@@ -17,7 +21,7 @@ export default function Image() {
           flexDirection: "column",
           justifyContent: "center",
           padding: "80px 90px",
-          fontFamily: "sans-serif",
+          fontFamily: "Inter",
         }}
       >
         <div
@@ -78,6 +82,6 @@ export default function Image() {
         </div>
       </div>
     ),
-    size,
+    { ...size, fonts: [{ name: "Inter", data: interBold, weight: 700 }] },
   );
 }
