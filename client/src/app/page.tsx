@@ -182,7 +182,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: "Tim Huitt",
-  jobTitle: "Software Engineer",
+  jobTitle: "Full-Stack Software Engineer",
   url: "https://portfolio.timhuitt.com",
   email: "tim@timhuitt.com",
   sameAs: [

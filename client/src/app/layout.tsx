@@ -29,6 +29,9 @@ export const metadata: Metadata = {
     type: "website",
     siteName: "Tim Huitt",
     locale: "en_US",
+    title: "Tim Huitt | Full-Stack Software Engineer",
+    description:
+      "Full-stack engineer with React, Next.js & TypeScript. Most recently sole engineer on a production healthcare platform.",
   },
   twitter: { card: "summary_large_image" },
 };
