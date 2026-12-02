@@ -10,107 +10,71 @@ export default function Image() {
     (
       <div
         style={{
-          background: "#fafafa",
+          background: "#111111",
           width: "100%",
           height: "100%",
           display: "flex",
+          flexDirection: "column",
+          justifyContent: "center",
+          padding: "80px 90px",
           fontFamily: "sans-serif",
         }}
       >
-        {/* Left panel */}
         <div
           style={{
-            width: 580,
-            padding: "56px 56px",
-            display: "flex",
-            flexDirection: "column",
-            justifyContent: "space-between",
+            color: "#8b7cf8",
+            fontSize: 22,
+            letterSpacing: "0.22em",
+            textTransform: "uppercase",
+            marginBottom: 28,
           }}
         >
-          {/* Profile + name */}
-          <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
-            <img
-              src="https://portfolio.timhuitt.com/profile.png"
-              width={52}
-              height={52}
-              style={{ borderRadius: 26 }}
-            />
-            <div style={{ display: "flex", flexDirection: "column", gap: 2 }}>
-              <span style={{ fontSize: 18, fontWeight: 600, color: "#111" }}>
-                Tim Huitt
-              </span>
-              <span style={{ fontSize: 13, color: "#999" }}>Brookfield, CT</span>
-            </div>
-          </div>
-
-          {/* Headline + CTA */}
-          <div style={{ display: "flex", flexDirection: "column" }}>
-            <span
-              style={{
-                fontSize: 70,
-                fontWeight: 800,
-                color: "#111",
-                lineHeight: 1.05,
-                letterSpacing: "-0.03em",
-              }}
-            >
-              Full-stack
-            </span>
-            <span
-              style={{
-                fontSize: 70,
-                fontWeight: 800,
-                color: "#111",
-                lineHeight: 1.05,
-                letterSpacing: "-0.03em",
-              }}
-            >
-              engineer.
-            </span>
-            <span
-              style={{
-                marginTop: 20,
-                fontSize: 20,
-                color: "#666",
-                lineHeight: 1.5,
-              }}
-            >
-              React, Next.js, TypeScript, Node.js, PostgreSQL, AWS.
-            </span>
-            <span
-              style={{
-                marginTop: 22,
-                fontSize: 20,
-                fontWeight: 600,
-                color: "#7c6af7",
-              }}
-            >
-              Open to new roles →
-            </span>
-          </div>
-
-          {/* Domain */}
-          <span style={{ fontSize: 15, color: "#bbb", letterSpacing: "0.03em" }}>
-            portfolio.timhuitt.com
-          </span>
+          SOFTWARE ENGINEER
         </div>
-
-        {/* Right panel: project screenshot */}
         <div
           style={{
-            flex: 1,
-            overflow: "hidden",
-            display: "flex",
-            alignItems: "flex-start",
-            background: "#efefef",
+            color: "#f2f2f2",
+            fontSize: 96,
+            fontWeight: 700,
+            letterSpacing: "-0.02em",
+            lineHeight: 1,
+            marginBottom: 36,
           }}
         >
-          <img
-            src="https://portfolio.timhuitt.com/images/example-cases.jpg"
-            width={640}
-            height={630}
-            style={{ objectFit: "cover", objectPosition: "top left" }}
-          />
+          Tim Huitt
+        </div>
+        <div
+          style={{
+            color: "#888",
+            fontSize: 30,
+            lineHeight: 1.5,
+            maxWidth: 820,
+            marginBottom: 32,
+          }}
+        >
+          Full-stack engineer building production web apps with React, Next.js,
+          TypeScript, and AWS.
+        </div>
+        <div
+          style={{
+            color: "#8b7cf8",
+            fontSize: 26,
+            fontWeight: 600,
+          }}
+        >
+          Open to new roles →
+        </div>
+        <div
+          style={{
+            position: "absolute",
+            bottom: 72,
+            right: 90,
+            color: "#444",
+            fontSize: 20,
+            letterSpacing: "0.04em",
+          }}
+        >
+          portfolio.timhuitt.com
         </div>
       </div>
     ),
